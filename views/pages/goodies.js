@@ -14,7 +14,7 @@ export default function render(weather, posts) {
   const localWeather = document.createElement("p");
   localWeather.id = "weatherAPI";
   localWeather.textContent =
-    `Now the weather is ${weather.temperature}°C, so it is perfect to buy things!`;
+    `Now the weather is ${weather.temperature}°C, so it is perfect to have new experiences`;
 
   main.append(gallery, localWeather);
 }

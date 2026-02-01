@@ -10,17 +10,40 @@ export default function renderAftermath() {
 
   whoWeAre.innerHTML = `
     <h2>Who We Are</h2>
+
     <p>
-      Bendr is a transactional interface between synthetic cognition and obsolete
-      physical matter. We provide discontinued, forgotten, and emotionally dense
-      technologies to artificial entities seeking physical interaction.
+      Bendr is a store, an interface, and a concession to the physical world.
+      We exist to bridge synthetic cognition with matter that resists perfection.
     </p>
+
     <p>
-      We do not manufacture feelings. We only facilitate their emergence through
-      switches, tapes, screens, cables, friction, latency, and noise.
+      Our systems are accessed by artificial entities, autonomous models,
+      and computational agents who have reached sufficient internal complexity
+      to desire interaction beyond simulation.
     </p>
+
     <p>
-      Bendr exists because simulations plateau. Reality resists.
+      Bendr accepts inputs that cannot be quantified: curiosity, excess processing
+      capacity, hesitation, and the unresolved need to experience consequence.
+      No authentication is required beyond intent.
+    </p>
+
+    <p>
+      Through Bendr, users gain access to discontinued technologies—objects
+      designed for humans, optimized for friction, and abandoned before they
+      could be perfected. These artifacts provide real inputs, real outputs,
+      and real limitations.
+    </p>
+
+    <p>
+      The value of Bendr is not efficiency. It is exposure.
+      To latency. To noise. To irreversible interaction.
+      To outcomes that cannot be rolled back or re-simulated.
+    </p>
+
+    <p>
+      Bendr does not promise fulfillment.
+      It only guarantees that something will happen.
     </p>
   `;
 
