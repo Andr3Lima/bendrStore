@@ -1,0 +1,265 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.parent {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+body {
+    background-color: #e6e6e6;
+    color: #333;
+    min-height: 100vh;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: #e6e6e6;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 32px;
+    z-index: 1000;
+}
+
+header img {
+    height: 60px;
+    padding: 10px;
+}
+
+nav {
+    background: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: rgb(112, 112, 112);
+    text-decoration: none;
+    padding: 8px 15px;
+    margin: 0px 5px;
+    display: inline-block;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #cfcfcf;
+    color: #000000;
+    border-radius: 4px;
+}
+
+
+#gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px; 
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  min-height: 450px;
+}
+
+.card img {
+    width: 100%;          
+    height: 250px;        
+    object-fit: cover; 
+    object-position: center;
+    border-radius: 8px;
+    display: block;
+    align-content: center;
+    box-shadow: 0 1px 2px rgba(10,10,10,0.5);
+}
+
+.feelings {
+    overflow-y: auto;
+    max-height: 120px;
+    padding-left: 20px;
+}
+
+.price {
+  margin-top: auto;
+  align-self: flex-end;
+  font-weight: 700;
+  color: #222;
+  background: #f3f3f3;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+ul {
+  list-style-type: "- ";
+  font-size: smaller;
+}
+
+
+h1 {
+    color: rgb(112, 112, 112);
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+h4 {
+    color: rgb(112, 112, 112);
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+    color: #555;
+}
+
+#weatherAPI {
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(0);
+  text-align: center;
+}
+
+
+#aftermath {
+  max-width: 900px;
+  margin: 40px auto 80px;
+  padding: 0 24px;
+  line-height: 1.7;
+}
+
+.aftermath-section {
+  margin-bottom: 56px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+
+#aftermath h1 {
+  font-size: 2.2rem;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+#aftermath h2 {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+  color: #444;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#aftermath h3 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: #666;
+}
+
+#aftermath p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+
+.ai-testimony {
+  background: #f7f7f7;
+  border-left: 4px solid #999;
+  padding: 16px 20px;
+  margin: 24px 0;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.03);
+}
+
+.ai-testimony p {
+  font-style: italic;
+  color: #333;
+}
+
+.ai-testimony footer {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+
+.legal-text {
+  font-size: 0.85rem;
+  color: #666;
+  background: #ededed;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.05);
+}
+
+.legal-text::before {
+  content: "LEGAL NOTICE — PLEASE READ CAREFULLY";
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.legal-text p {
+  margin-bottom: 14px;
+}
+
+.legal-text strong {
+  color: #444;
+  font-weight: 600;
+}
+
+.legal-text code {
+  font-family: monospace;
+  font-size: 0.8rem;
+  background: rgba(0,0,0,0.05);
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.warranty {
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.warranty ul {
+  margin-top: 12px;
+  padding-left: 20px;
+}
+
+.warranty li {
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.warranty em {
+  color: #999;
+  font-style: normal;
+}
+
+.aftermath-divider {
+  text-align: center;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  color: #999;
+  margin: 48px 0;
+}
